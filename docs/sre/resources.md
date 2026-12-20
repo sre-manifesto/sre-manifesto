@@ -167,15 +167,21 @@ All OSS tools and technologies for SREs!
 
 ### Platform
 
-* [Backstage](https://backstage.io/)
+| **Tool name** | **Type** | **Description** | **Main Features** | **Link** |
+| :------------ | :------- | :-------------- | :---------------- | :------: |
+| **Backstage** | Developer portal and internal platform | An open platform for building developer portals that unify infrastructure, tools, services, and documentation. | Software catalog; software templates; TechDocs; search; plugin ecosystem; service ownership. | [website](https://backstage.io/) |
+| | | | | |
 
 ### Security
 
-* [falco](https://falco.org/)
-* [kube-bench](https://github.com/aquasecurity/kube-bench/)
-* [OPA](https://www.openpolicyagent.org/)
-* [trivy](https://trivy.dev/latest/)
-* [Vault](https://www.vaultproject.io/)
-* [OpenBao](https://openbao.org/)
+| **Tool name** | **Type** | **Description** | **Main Features** | **Link** |
+| :------------ | :------- | :-------------- | :---------------- | :------: |
+| **Falco** | Runtime security and threat detection | A cloud-native security tool for detecting threats and compliance violations across hosts, containers, Kubernetes, and cloud environments. | Real-time detection; custom rules; eBPF monitoring; Kubernetes metadata; cloud event plugins; alert integrations. | [website](https://falco.org/) |
+| **kube-bench** | Kubernetes security benchmark | A tool that checks Kubernetes deployments against the CIS Kubernetes Benchmark. | CIS compliance checks; control-plane testing; worker-node testing; managed Kubernetes support; JSON and JUnit output. | [repo](https://github.com/aquasecurity/kube-bench/) |
+| **OPA** | Policy engine | An open source, general-purpose policy engine for enforcing policies across infrastructure and applications. | Rego policy language; admission control; policy as code; decision APIs; audit and authorization. | [website](https://www.openpolicyagent.org/) |
+| **Trivy** | Security scanner | A comprehensive scanner for vulnerabilities, misconfigurations, secrets, and licenses in software supply chains. | Container and image scanning; IaC scanning; SBOM generation; secret detection; license discovery; CI/CD integration. | [website](https://trivy.dev/) |
+| **Vault** | Secrets management | A system for securely storing and controlling access to secrets, tokens, passwords, certificates, and encryption keys. | Dynamic secrets; encryption as a service; access policies; secret leasing and revocation; audit logging; high availability. | [website](https://www.vaultproject.io/) |
+| **OpenBao** | Secrets management | A community-governed fork of Vault for storing, distributing, and managing sensitive data. | Secure secret storage; dynamic secrets; encryption as a service; identity-based access; leasing; revocation. | [website](https://openbao.org/) |
+| | | | | |
 
 ## End
