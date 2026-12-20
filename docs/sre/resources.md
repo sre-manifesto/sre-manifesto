@@ -141,14 +141,20 @@ All OSS tools and technologies for SREs!
 
 ### DevOps
 
-* [ArgoCD](https://argo-cd.readthedocs.io/en/stable/)
-* [Jenkins](https://www.jenkins.io/)
+| **Tool name** | **Type** | **Description** | **Main Features** | **Link** |
+| :------------ | :------- | :-------------- | :---------------- | :------: |
+| **Argo CD** | GitOps continuous delivery | A declarative, GitOps-based continuous delivery tool for Kubernetes. | Git as source of truth; drift detection; automated synchronization; rollback; Helm and Kustomize support; multi-cluster delivery. | [website](https://argo-cd.readthedocs.io/en/stable/) |
+| **Jenkins** | CI/CD automation server | An extensible automation server for building, testing, and delivering software. | Pipeline as code; distributed builds; broad plugin ecosystem; web-based configuration; cross-platform support. | [website](https://www.jenkins.io/) |
+| | | | | |
 
 ### Network
 
-* [cilium](https://cilium.io/)
-* [Envoy](https://www.envoyproxy.io/)
-* [Istio](https://istio.io/)
+| **Tool name** | **Type** | **Description** | **Main Features** | **Link** |
+| :------------ | :------- | :-------------- | :---------------- | :------: |
+| **Cilium** | Kubernetes networking, observability, and security | An eBPF-based platform for cloud-native networking, visibility, and security. | eBPF networking; network policy; service load balancing; cluster mesh; transparent encryption; Hubble observability. | [website](https://cilium.io/) |
+| **Envoy** | Edge and service proxy | An open source proxy for cloud-native and AI-native applications. | Layer 7 routing; load balancing; dynamic xDS configuration; TLS and mTLS; observability; extensibility. | [website](https://www.envoyproxy.io/) |
+| **Istio** | Service mesh | A programmable, application-aware network for securing and connecting Kubernetes and traditional workloads. | Traffic management; mTLS and authorization; telemetry; resilience; sidecar and ambient modes. | [website](https://istio.io/) |
+| | | | | |
 
 ### Observability
 
