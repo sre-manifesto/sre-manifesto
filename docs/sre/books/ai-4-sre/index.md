@@ -9,6 +9,7 @@ Version: 2024-01
 | **Chapter** | **Title** | **Description** | **Link** |
 | :---------- | :-------- | :------------ | :------ |
 | 01 | AI/ML Concepts and Applications | Foundations of AI, ML, deep learning, and where they fit in DevOps and SRE work. | [Read chapter](./chapter-01.md) |
+| 02 | AI/ML Strategies and Models | Enterprise AI adoption, maturity models, and operational approaches including AIOps, ModelOps, MLOps, LLMOps, and ChatOps. | [Read chapter](./chapter-02.md) |
 | | | | |
 
 ### About this e-book

@@ -5,7 +5,7 @@
 | **Name** | **Title** | **Company** | **Date** |
 | :------- | :-------- | :---------- | :------- |
 | `Jeremy Proffitt`                 | SRE Director | Ally | 2022-08-22 |
-| `Rod Anami`                       | Lead SRE | Kyndryl | 2022-08-22 |
+| `Rod Anami`                       | Staff SRE | 3M | 2022-08-22 |
 | `Gene Brown`                      | Distinguished Engineer | Kyndryl | 2022-08-22 |
 | `Chris Smith`                     | Senior Director | Ally | 2022-08-22 |
 | `Brannen Taylor`                  | Network Manager | LendingTree | 2022-08-22 |
@@ -29,7 +29,7 @@
 | `Elton Pontes Goncalves`          | Senior Software Engineer DevOps / SRE | Apple Developer Academy - UFPE | 2025-12-11 |
 | `Willian Bersch Yamashita`        | SRE Specialist | Bradesco S.A. | 2026-06-21 |
 | `William Akihiro Alves Aisawa`    | Site Reliability Engineer | ICMC-USP | 2026-06-21 |
-| `Martin Mintah` | DevOps Engineer | Interpol | 2026-10-20 |
+| `Martin Mintah`                   | DevOps Engineer | Interpol | 2026-10-20 |
 
 ## Disclaimer
 
