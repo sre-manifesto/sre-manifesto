@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../images/sre-knot.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1510,6 +1510,16 @@
 </thead>
 <tbody>
 <tr>
+<td style="text-align: left;">The State of SRE and Platform Engineering 2026</td>
+<td style="text-align: left;">Site reliability engineering and platform engineering are now widely implemented and essential to modern cloud operations. Adoption is no longer the question. The challenge now is scaling, integration, and managing complexity during the rapid growth of AI within cloud applications.</td>
+<td style="text-align: center;"><a href="https://www.dynatrace.com/resources/ebooks/sre-report/">Dynatrace</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">The SRE Report 2026</td>
+<td style="text-align: left;">Realibility isn’t just about keeping systems up anymore. The 2026 SRE Report shows a broader shift underway: from uptime to experience, from toil to intelligence, from tools to strategy, and from systems to people</td>
+<td style="text-align: center;"><a href="https://www.logicmonitor.com/resources/sre-report-2026">LogicMonitor</a></td>
+</tr>
+<tr>
 <td style="text-align: left;">The SRE Report 2025</td>
 <td style="text-align: left;">Now in its seventh year, Catchpoint's annual SRE Report is considered the trusted resource for catalyzing innovative business conversations and infusing IT practitioner experiences into professional research.</td>
 <td style="text-align: center;"><a href="https://www.catchpoint.com/asset/2025-sre-report">Catchpoint</a></td>
@@ -1599,30 +1609,37 @@
 <tr>
 <td style="text-align: left;"><strong>docker</strong></td>
 <td style="text-align: left;">Container runtime and management</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">A platform for building, distributing, and running containerized applications and agent sandboxes.</td>
+<td style="text-align: left;">Container images; Docker Engine; Docker Desktop; Compose; Docker Hub; hardened images.</td>
 <td style="text-align: center;"><a href="https://www.docker.com/">website</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kanivete</strong></td>
 <td style="text-align: left;">K8s troubleshooting</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">A container image containing a collection of diagnostic tools for troubleshooting Kubernetes workloads.</td>
+<td style="text-align: left;">Network debugging; process inspection; shell access; ephemeral debugging containers.</td>
 <td style="text-align: center;"><a href="https://github.com/kyndryl-open-source/kanivete">repo</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kubernetes</strong></td>
-<td style="text-align: left;">Pod orchestration</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Container orchestration</td>
+<td style="text-align: left;">An open source system for automating the deployment, scaling, and management of containerized applications.</td>
+<td style="text-align: left;">Service discovery; load balancing; self-healing; automated rollouts; secret and configuration management; storage orchestration.</td>
 <td style="text-align: center;"><a href="https://kubernetes.io">website</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>podman</strong></td>
 <td style="text-align: left;">Container runtime and management</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">An open source, daemonless tool for developing, managing, and running containers, pods, and images.</td>
+<td style="text-align: left;">Daemonless operation; rootless containers; pod support; Kubernetes compatibility; Docker-compatible CLI.</td>
 <td style="text-align: center;"><a href="https://podman.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reliaburger</strong></td>
+<td style="text-align: left;">Container orchestration</td>
+<td style="text-align: left;">A compact, single-binary container platform designed to be installed and operated by AI agents.</td>
+<td style="text-align: left;">Workload scheduling; batch jobs; ingress; mTLS; service discovery; metrics; logs; registry; GitOps; fault injection.</td>
+<td style="text-align: center;"><a href="https://reliaburger.com">website</a></td>
 </tr>
 <tr>
 <td style="text-align: left;"></td>
@@ -1634,16 +1651,82 @@
 </tbody>
 </table>
 <h3 id="devops">DevOps</h3>
-<ul>
-<li><a href="https://argo-cd.readthedocs.io/en/stable/">ArgoCD</a></li>
-<li><a href="https://www.jenkins.io/">Jenkins</a></li>
-</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Tool name</strong></th>
+<th style="text-align: left;"><strong>Type</strong></th>
+<th style="text-align: left;"><strong>Description</strong></th>
+<th style="text-align: left;"><strong>Main Features</strong></th>
+<th style="text-align: center;"><strong>Link</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Argo CD</strong></td>
+<td style="text-align: left;">GitOps continuous delivery</td>
+<td style="text-align: left;">A declarative, GitOps-based continuous delivery tool for Kubernetes.</td>
+<td style="text-align: left;">Git as source of truth; drift detection; automated synchronization; rollback; Helm and Kustomize support; multi-cluster delivery.</td>
+<td style="text-align: center;"><a href="https://argo-cd.readthedocs.io/en/stable/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Jenkins</strong></td>
+<td style="text-align: left;">CI/CD automation server</td>
+<td style="text-align: left;">An extensible automation server for building, testing, and delivering software.</td>
+<td style="text-align: left;">Pipeline as code; distributed builds; broad plugin ecosystem; web-based configuration; cross-platform support.</td>
+<td style="text-align: center;"><a href="https://www.jenkins.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="network">Network</h3>
-<ul>
-<li><a href="https://cilium.io/">cilium</a></li>
-<li><a href="https://www.envoyproxy.io/">Envoy</a></li>
-<li><a href="https://istio.io/">Istio</a></li>
-</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Tool name</strong></th>
+<th style="text-align: left;"><strong>Type</strong></th>
+<th style="text-align: left;"><strong>Description</strong></th>
+<th style="text-align: left;"><strong>Main Features</strong></th>
+<th style="text-align: center;"><strong>Link</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Cilium</strong></td>
+<td style="text-align: left;">Kubernetes networking, observability, and security</td>
+<td style="text-align: left;">An eBPF-based platform for cloud-native networking, visibility, and security.</td>
+<td style="text-align: left;">eBPF networking; network policy; service load balancing; cluster mesh; transparent encryption; Hubble observability.</td>
+<td style="text-align: center;"><a href="https://cilium.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Envoy</strong></td>
+<td style="text-align: left;">Edge and service proxy</td>
+<td style="text-align: left;">An open source proxy for cloud-native and AI-native applications.</td>
+<td style="text-align: left;">Layer 7 routing; load balancing; dynamic xDS configuration; TLS and mTLS; observability; extensibility.</td>
+<td style="text-align: center;"><a href="https://www.envoyproxy.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Istio</strong></td>
+<td style="text-align: left;">Service mesh</td>
+<td style="text-align: left;">A programmable, application-aware network for securing and connecting Kubernetes and traditional workloads.</td>
+<td style="text-align: left;">Traffic management; mTLS and authorization; telemetry; resilience; sidecar and ambient modes.</td>
+<td style="text-align: center;"><a href="https://istio.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="observability">Observability</h3>
 <table>
 <thead>
@@ -1687,18 +1770,96 @@
 </tbody>
 </table>
 <h3 id="platform">Platform</h3>
-<ul>
-<li><a href="https://backstage.io/">Backstage</a></li>
-</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Tool name</strong></th>
+<th style="text-align: left;"><strong>Type</strong></th>
+<th style="text-align: left;"><strong>Description</strong></th>
+<th style="text-align: left;"><strong>Main Features</strong></th>
+<th style="text-align: center;"><strong>Link</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Backstage</strong></td>
+<td style="text-align: left;">Developer portal and internal platform</td>
+<td style="text-align: left;">An open platform for building developer portals that unify infrastructure, tools, services, and documentation.</td>
+<td style="text-align: left;">Software catalog; software templates; TechDocs; search; plugin ecosystem; service ownership.</td>
+<td style="text-align: center;"><a href="https://backstage.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
 <h3 id="security">Security</h3>
-<ul>
-<li><a href="https://falco.org/">falco</a></li>
-<li><a href="https://github.com/aquasecurity/kube-bench/">kube-bench</a></li>
-<li><a href="https://www.openpolicyagent.org/">OPA</a></li>
-<li><a href="https://trivy.dev/latest/">trivy</a></li>
-<li><a href="https://www.vaultproject.io/">Vault</a></li>
-<li><a href="https://openbao.org/">OpenBao</a></li>
-</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Tool name</strong></th>
+<th style="text-align: left;"><strong>Type</strong></th>
+<th style="text-align: left;"><strong>Description</strong></th>
+<th style="text-align: left;"><strong>Main Features</strong></th>
+<th style="text-align: center;"><strong>Link</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Falco</strong></td>
+<td style="text-align: left;">Runtime security and threat detection</td>
+<td style="text-align: left;">A cloud-native security tool for detecting threats and compliance violations across hosts, containers, Kubernetes, and cloud environments.</td>
+<td style="text-align: left;">Real-time detection; custom rules; eBPF monitoring; Kubernetes metadata; cloud event plugins; alert integrations.</td>
+<td style="text-align: center;"><a href="https://falco.org/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>kube-bench</strong></td>
+<td style="text-align: left;">Kubernetes security benchmark</td>
+<td style="text-align: left;">A tool that checks Kubernetes deployments against the CIS Kubernetes Benchmark.</td>
+<td style="text-align: left;">CIS compliance checks; control-plane testing; worker-node testing; managed Kubernetes support; JSON and JUnit output.</td>
+<td style="text-align: center;"><a href="https://github.com/aquasecurity/kube-bench/">repo</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OPA</strong></td>
+<td style="text-align: left;">Policy engine</td>
+<td style="text-align: left;">An open source, general-purpose policy engine for enforcing policies across infrastructure and applications.</td>
+<td style="text-align: left;">Rego policy language; admission control; policy as code; decision APIs; audit and authorization.</td>
+<td style="text-align: center;"><a href="https://www.openpolicyagent.org/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Trivy</strong></td>
+<td style="text-align: left;">Security scanner</td>
+<td style="text-align: left;">A comprehensive scanner for vulnerabilities, misconfigurations, secrets, and licenses in software supply chains.</td>
+<td style="text-align: left;">Container and image scanning; IaC scanning; SBOM generation; secret detection; license discovery; CI/CD integration.</td>
+<td style="text-align: center;"><a href="https://trivy.dev/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Vault</strong></td>
+<td style="text-align: left;">Secrets management</td>
+<td style="text-align: left;">A system for securely storing and controlling access to secrets, tokens, passwords, certificates, and encryption keys.</td>
+<td style="text-align: left;">Dynamic secrets; encryption as a service; access policies; secret leasing and revocation; audit logging; high availability.</td>
+<td style="text-align: center;"><a href="https://www.vaultproject.io/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OpenBao</strong></td>
+<td style="text-align: left;">Secrets management</td>
+<td style="text-align: left;">A community-governed fork of Vault for storing, distributing, and managing sensitive data.</td>
+<td style="text-align: left;">Secure secret storage; dynamic secrets; encryption as a service; identity-based access; leasing; revocation.</td>
+<td style="text-align: center;"><a href="https://openbao.org/">website</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
 <h2 id="end">End</h2>
 
 
@@ -1764,7 +1925,7 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.annotate", "content.tabs.link", "navigation.sections", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.integrate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
