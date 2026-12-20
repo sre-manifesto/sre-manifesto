@@ -107,6 +107,8 @@ ALL SRE resources in a single page!
 
 | **Document Title** | **Description** | **Link** |
 | :----------------- | :-------------- | :------: |
+| The State of SRE and Platform Engineering 2026 | Site reliability engineering and platform engineering are now widely implemented and essential to modern cloud operations. Adoption is no longer the question. The challenge now is scaling, integration, and managing complexity during the rapid growth of AI within cloud applications.| [Dynatrace](https://www.dynatrace.com/resources/ebooks/sre-report/) |
+| The SRE Report 2026 | Realibility isn’t just about keeping systems up anymore. The 2026 SRE Report shows a broader shift underway: from uptime to experience, from toil to intelligence, from tools to strategy, and from systems to people | [LogicMonitor](https://www.logicmonitor.com/resources/sre-report-2026) |
 | The SRE Report 2025 | Now in its seventh year, Catchpoint's annual SRE Report is considered the trusted resource for catalyzing innovative business conversations and infusing IT practitioner experiences into professional research. | [Catchpoint](https://www.catchpoint.com/asset/2025-sre-report) |
 | Training Site Reliability Engineers: What Your Organization Needs to Create a Learning Program | Providing training and education for Site Reliability Engineers is universally important to set them up for success in your organization. | [Google](https://sre.google/resources/practices-and-processes/training-site-reliability-engineers/) |
 | | | |
@@ -130,10 +132,11 @@ All OSS tools and technologies for SREs!
 
 | **Tool name** | **Type** | **Description** | **Main Features** | **Link** |
 | :------------ | :------- | :-------------- | :---------------- | :------: |
-| **docker** | Container runtime and management | | | [website](https://www.docker.com/) |
-| **Kanivete** | K8s troubleshooting | | | [repo](https://github.com/kyndryl-open-source/kanivete) |
-| **Kubernetes** | Pod orchestration | | | [website](https://kubernetes.io) |
-| **podman** | Container runtime and management | | | [website](https://podman.io/) |
+| **docker** | Container runtime and management | A platform for building, distributing, and running containerized applications and agent sandboxes. | Container images; Docker Engine; Docker Desktop; Compose; Docker Hub; hardened images. | [website](https://www.docker.com/) |
+| **Kanivete** | K8s troubleshooting | A container image containing a collection of diagnostic tools for troubleshooting Kubernetes workloads. | Network debugging; process inspection; shell access; ephemeral debugging containers. | [repo](https://github.com/kyndryl-open-source/kanivete) |
+| **Kubernetes** | Container orchestration | An open source system for automating the deployment, scaling, and management of containerized applications. | Service discovery; load balancing; self-healing; automated rollouts; secret and configuration management; storage orchestration. | [website](https://kubernetes.io) |
+| **podman** | Container runtime and management | An open source, daemonless tool for developing, managing, and running containers, pods, and images. | Daemonless operation; rootless containers; pod support; Kubernetes compatibility; Docker-compatible CLI. | [website](https://podman.io/) |
+| **Reliaburger** | Container orchestration | A compact, single-binary container platform designed to be installed and operated by AI agents. | Workload scheduling; batch jobs; ingress; mTLS; service discovery; metrics; logs; registry; GitOps; fault injection. | [website](https://reliaburger.com) |
 | | | | | |
 
 ### DevOps
