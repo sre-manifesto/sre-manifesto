@@ -10,6 +10,7 @@ Version: 2024-01
 | :---------- | :-------- | :------------ | :------ |
 | 01 | AI/ML Concepts and Applications | Foundations of AI, ML, deep learning, and where they fit in DevOps and SRE work. | [Read chapter](./chapter-01.md) |
 | 02 | AI/ML Strategies and Models | Enterprise AI adoption, maturity models, and operational approaches including AIOps, ModelOps, MLOps, LLMOps, and ChatOps. | [Read chapter](./chapter-02.md) |
+| 03 | Continuous Development with AI | Using generative AI as a coding assistant, with practical guidance for LLMs, GitHub Copilot, and Code LLaMA. | [Read chapter](./chapter-03.md) |
 | | | | |
 
 ### About this e-book

@@ -121,11 +121,11 @@ All OSS tools and technologies for SREs!
 
 | **Tool name** | **Type** | **Description** | **Main Features** | **Link** |
 | :------------ | :------- | :-------------- | :---------------- | :------: |
-| **Ansible** | Infrastructure configuration | | | [website](https://www.ansible.com/) |
-| **Chef** | Infrastructure configuration | | | [website](https://www.chef.io/) |
-| **Helm** | K8s configuration | | | [website](https://helm.sh/) |
-| **Puppet** | Infrastructure configuration | | | [website](https://www.puppet.com/) |
-| **Terraform** | Infrastructure provisioning, IaC | | | [website](https://www.terraform.io/)|
+| **Ansible** | Infrastructure configuration | An agentless automation platform for configuring systems, deploying applications, and orchestrating infrastructure. | YAML playbooks; idempotent execution; inventory management; modules; role reuse; automation controller. | [website](https://www.ansible.com/) |
+| **Chef** | Infrastructure configuration | A policy-driven infrastructure automation platform for defining and enforcing system configuration as code. | Chef Infra; recipes and cookbooks; desired-state configuration; compliance automation; workstation tooling. | [website](https://www.chef.io/) |
+| **Helm** | K8s configuration | The package manager for deploying and managing applications on Kubernetes. | Reusable charts; templating; release management; upgrades and rollbacks; chart repositories. | [website](https://helm.sh/) |
+| **Puppet** | Infrastructure configuration | A configuration management platform that automates infrastructure provisioning, compliance, and desired state. | Declarative manifests; idempotent configuration; agent and agentless workflows; reporting; policy enforcement. | [website](https://www.puppet.com/) |
+| **Terraform** | Infrastructure provisioning, IaC | An infrastructure as code tool for provisioning and managing infrastructure across cloud and on-premises environments. | Declarative HCL; execution plans; state management; provider ecosystem; modules; automated lifecycle management. | [website](https://www.terraform.io/) |
 | | | | | |
 
 ### Container
