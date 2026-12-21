@@ -1,0 +1,1126 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The SRE Manifesto is a collection of principles, values and practices that guide the work of SREs.">
+      
+      
+        <meta name="author" content="The SRE Manifesto">
+      
+      
+        <link rel="canonical" href="https://www.sre-manifesto.org/sre/books/ai-4-sre/chapter-03/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../images/sre-knot.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>The SRE Manifesto - The SRE Manifesto</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="darkblue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#the-sre-manifesto" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="The SRE Manifesto" class="md-header__button md-logo" aria-label="The SRE Manifesto" data-md-component="logo">
+      
+  <img src="../../../../images/sre-knot.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            The SRE Manifesto
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The SRE Manifesto
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="darkblue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="slate" data-md-color-accent="darkgreen"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/rod4n4m1/sre-manifesto/issues" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Feedback/Issues
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../about/site/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../manifesto/" class="md-tabs__link">
+          
+  
+  
+  SRE
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="The SRE Manifesto" class="md-nav__button md-logo" aria-label="The SRE Manifesto" data-md-component="logo">
+      
+  <img src="../../../../images/sre-knot.png" alt="logo">
+
+    </a>
+    The SRE Manifesto
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/rod4n4m1/sre-manifesto/issues" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Feedback/Issues
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../about/site/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About this project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../about/author/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About the author
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SRE
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SRE
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../manifesto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Manifesto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../practices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Practices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../knot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Knot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../role/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Role
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../supporters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Signatories and Supporters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../revisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Manifesto Revisions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="the-sre-manifesto">The SRE Manifesto</h1>
+<h2 id="ai-for-devops-and-site-reliability-engineering">AI for DevOps and Site Reliability Engineering</h2>
+<p>Version: <code>2024-01</code></p>
+<h3 id="chapter-03-continuous-development-with-ai">Chapter 03 - Continuous Development with AI</h3>
+<p>Generative AI (GenAI), through large language models (LLMs), is helpful with many laborious problems where verbose texting is necessary. One of the critical areas where LLMs are shining nowadays is code generation. Examples of those labor-intense tasks are:</p>
+<ul>
+<li>Writing down well-known standard algorithms multiple times seems tedious.</li>
+<li>Documenting numerous lines of code resembles toil for most developers.</li>
+<li>Translating code from one programming language to another may take time and effort.</li>
+</ul>
+<p>LLMs can alleviate some of this burden, but not without a toll, as we will see in this chapter.</p>
+<p>DevOps and site reliability engineering require software development skills, including coding. DevOps engineers help with application development when needed and work on the automation of the delivery pipeline by coding scripts and automata. They also create a continuous development environment with tools and integrations to maximize the developers' productivity.</p>
+<p>This chapter assists readers in understanding how to achieve continuous development with GenAI (focused on LLMs) aid. Discusses what AI can do for software development in general terms. Teaches how to use AI as a co-programmer. Gives practical knowledge on implementing GitHub Copilot. Also, it provides a valuable understanding of implementing the Code LLaMA.</p>
+<p>In this chapter, we're going to cover the following main topics:</p>
+<ul>
+<li>Developing code with AI</li>
+<li>AI as co-programmer</li>
+<li>Practice: Implementing GitHub Copilot</li>
+<li>Practice: Implementing Code LLaMA</li>
+</ul>
+<h2 id="technical-requirements">Technical requirements</h2>
+<p>This chapter will discuss LLMs in detail with practice coding. At the end of this chapter, you'll find the two labs based on an Integrated Development Environment (IDE). We want to ensure you leave this chapter knowing how to implement LLMs to leverage the software development process. You will need the following for the lab:</p>
+<ul>
+<li>A laptop with access to the Internet</li>
+<li>Microsoft VS Code available on your laptop</li>
+<li>Git or GitHub Desktop installed on your laptop</li>
+<li>Python and PIP installed and configured</li>
+</ul>
+<p>You can find all the files about this chapter on GitHub at https://github.com/PacktPublishing/AI-for-DevOps-and-Site-Reliability-Engineering.</p>
+<p>Let's get into how we develop code with AI assistance.</p>
+<h2 id="developing-code-with-ai">Developing code with AI</h2>
+<p>We have large language models at the intersection of AI and natural language processing (NLP). Since it can render human-language texts and speech, could it generate code based on a particular programming language? Yes, it can. It just needs to be trained for it. Programming languages and human idioms have semantic rules and vocabularies, so naturally, they are in the same AI problem domain.</p>
+<p>Many working implementations of coding LLMs are available in the market, including a few outstanding examples, as shown below.</p>
+<p><img alt="3.1" src="../assets/chapter3-1b.png" />
+Figure 3.1 - Coding LLMs ecosystem with the most prominent examples</p>
+<p>The above list is not comprehensive but contains serving applications related to the most prominent fine-tuned LLMs for generating code. The empty tiles represent future models that are in development. For the colored tiles, it's possible to deploy any of them to your environment, but it's paramount to understand how they construct code and what they can't do before selecting a proper solution.</p>
+<p>With that in mind, we divide this section into the following topics:</p>
+<ul>
+<li>LLMs under the hood</li>
+<li>Generating code with an LLM</li>
+<li>From coding to software development</li>
+<li>LLM limitations and constraints</li>
+</ul>
+<p>Let's start by taking a look at the architecture and segments of an LLM first.</p>
+<h3 id="llms-under-the-hood">LLMs under the hood</h3>
+<p>LLMs are pre-trained and fine-tuned AI models. They rely on an intricate grid of neural networks called foundation models (FMs). The FM is trained with massive datasets and then fine-tuned for a specific purpose, such as machine translation or code generation. Fine-tuning takes a pre-trained model (an FM here) and further trains it on a targeted dataset. Fine-tuning aims to maintain the original capabilities of an FM while fitting it to serve more specialized use cases. Three examples of open-source licensed training datasets:</p>
+<ul>
+<li>The Pile (https://pile.eleuther.ai/): It's an 825 GiB dataset consisting of an English text corpus collected by Gao et al. in 2020. It has 22 subsets, one of which is programming language code from public GitHub repositories with more than 100 stars.</li>
+<li>Google BigQuery public datasets (https://cloud.google.com/bigquery/public-data): It's a collection of publicly available datasets that anyone can retrieve through the BigQuery framework. Those datasets span multiple knowledge domains, including medical, census, patents, programming languages, and books.</li>
+<li>Common Crawl (https://commoncrawl.org/): It's the Internet knowledge with over three billion pages and 100 PiB of data crawled from websites.</li>
+</ul>
+<p>The quality of training data will significantly impact any LLM's accuracy and performance. Many commercial models use proprietary or treated public datasets to improve their performance. Depending on its purpose, companies may also generate their own datasets to train the model. Data quality indicators can be completeness, consistency, and freshness.</p>
+<p>Most recent LLMs use the design of transformer neural architecture, revolutionizing this AI arena. A transformer is a novel deep-learning architecture developed by Google that can process sequential data such as text, audio, image, and video.</p>
+<p>When an LLM, using this architecture, receives text input, for instance, "write a function that sums two numbers," the tokenizer component breaks it down in a machine-readable way. It makes each piece of that sentence a token (or vocable) represented by a number, such as breaking down a long string into a list of words and each word associated with an integer number. This tokenizing process is achieved based on the NLP algorithm, which passes those tokens through the transformer model as a vector representation through the embedding component. The position of each token in the vector is used to perform ordinary matrix operations in traditional computer science. The encoder produces intermediary states (hidden states), which the decoder processes to calculate the probability of the next vocables based on those. Finally, the tokenizer assembles the output text with the predicted tokens. The figure below shows this flow.</p>
+<p><img alt="3.2" src="../assets/chapter3-2a.png" />
+Figure 3.2 - Flowchart using transformer architecture LLM to generate texts</p>
+<p>Let's talk about the main components of the above flowchart without going too deep.</p>
+<h4 id="tokenizer">Tokenizer</h4>
+<p>Strictly speaking, tokenizers are not part of the transformer model architecture, but they are necessary to map sentences into a vector of indexes and vice versa. Each vocable (word, punctuation, and symbol) turns in an index to the vocabulary matrix. For instance, the sentence "def hello_world(): print('Hello, world!')" becomes the vector [4299, 23748, 62, 6894, 33529, 30812, 10786, 15496, 11, 995, 0, 11537]. The LLM entries are integer numbers, each representing a vocable. The tokenizer also assembles a sentence out of a vector; using the vector above, we would have the following tokens: |def| hello|_|world|():| printf|('|Hello|,| world|!|')|. We used the symbol "|" to separate them. This tokenizer decoding method is how the LLM infers new sentences from the output vectors.</p>
+<h4 id="encoder">Encoder</h4>
+<p>The encoder is one of the main parts of the transformer architecture and is responsible for processing the input tokens. It contains an input embedding (word embedding) and multiple repeated blocks with different layers. For example, the first architecture design had six encoder blocks, but this number varies per implementation (CodeGen LLM has 20 blocks, for example). Each encoder repeated block has three primary layers:</p>
+<ul>
+<li>Multi-head attention (MHA)</li>
+<li>Feed-forward (multilayer perceptrons)</li>
+<li>Layer normalizations for each previous</li>
+</ul>
+<p>Input/output embedding is a technique used to expand the meaning of each token. It's a neural network that maps tokens to word vectors. A word vector is a numerical representation of how often words appear next to each other. That way, the model infers a vector with possible sentence uses for each token.</p>
+<p>MHA is a self-attention mechanism that allows a deep neural network to pay more attention to specific input tokens. This mechanism is employed in NLP tasks to capture dependencies and relationships within input sequences. For instance, a verb word may have more critical information for the code that an LLM needs to render.</p>
+<p>Feed-forward is a deep neural network also called multilayer perceptrons. This kind of neural network helps with parallel computation, which is more challenging for convolutional and recurrent neural networks.</p>
+<p>Layer normalizations help to keep equal distribution across all features for the inputs from the previous layer to the next one.</p>
+<h4 id="decoder">Decoder</h4>
+<p>The decoding process has an additional MHA layer to process the encoder outputs, fed through linear or non-linear (e.g., Sigmoid, SoftMax) activation functions to provide decoded results. The Linear will map those values to the vocabulary-based predictions, and SoftMax will transform such forecasts into token probabilities (the next most probable token). The decoder's purpose is to merge the encoder output states with the target output tokens and to make predictions on the next token—the encoder and decoder work together to take advantage of all trained repeated blocks.</p>
+<p>Vaswani et al. first proposed the transformer model architecture in a paper called Attention is All You Need in 2017 (See the link in the Further reading section).</p>
+<blockquote>
+<p>Important note: It's not our intention to dissect an LLM by looking at each algorithm block from an actual implementation but to understand the essential functional parts inside one. For this purpose, we use the CodeGen LLM from Salesforce, maintained by Hugging Face, as a reference in the following sub-sections. You can find more information about CodeGen LLM at this link: https://huggingface.co/Salesforce/codegen-350M-mono.</p>
+</blockquote>
+<p>Now that you have seen an x-ray of an LLM let's use an actual implementation.</p>
+<h3 id="generating-code-with-an-llm">Generating code with an LLM</h3>
+<p>In this section, we get into practical by implementing a transformer-based LLM using Python (versions 3.8-3.10). We use the available demonstration code from our GitHub repository located at this link: https://github.com/PacktPublishing/AI-for-DevOps-and-Site-Reliability-Engineering/tree/main/Chapter03/codegen.</p>
+<p>First of all, we need to install all the necessary libraries with the following command:</p>
+<pre><code class="language-console">$ pip install -r requirements.txt
+</code></pre>
+<p>Then, we run our first code-generator LLM based on the CodeGen LLM from Salesforce:</p>
+<pre><code class="language-console">$ python codegen-llm.py
+</code></pre>
+<p>This program will load the pre-trained and fine-tuned LLM for Python called Salesforce/codegen-350M-mono, which has 350 million trained parameters. It is possible to use a larger model with 16 billion parameters (Salesforce/codegen-16B-mono), which requires roughly 80 GB of memory and, thus, a non-affordable computer.</p>
+<p>It will show the LLM architecture after it loads the model and paired tokenizer. We reproduced part of the output below.</p>
+<p>Model summarization output:</p>
+<pre><code class="language-text">Model summary:
+===========================================================================
+Layer (type:depth-idx)                             Param #
+===========================================================================
+CodeGenForCausalLM                                 --
+├─CodeGenModel: 1-1                                --
+│    └─Embedding: 2-1                              52,428,800
+│    └─Dropout: 2-2                                --
+│    └─ModuleList: 2-3                             --
+│    │    └─CodeGenBlock: 3-1                      --
+│    │    │    └─LayerNorm: 4-1                    2,048
+│    │    │    └─CodeGenAttention: 4-2             --
+│    │    │    │    └─Dropout: 5-1                 --
+│    │    │    │    └─Dropout: 5-2                 --
+│    │    │    │    └─Linear: 5-3                  3,145,728
+│    │    │    │    └─Linear: 5-4                  1,048,576
+│    │    │    └─CodeGenMLP: 4-3                   --
+│    │    │    │    └─Linear: 5-5                  4,198,400
+│    │    │    │    └─Linear: 5-6                  4,195,328
+│    │    │    │    └─NewGELUActivation: 5-7       --
+│    │    │    │    └─Dropout: 5-8                 --
+...
+│    └─LayerNorm: 2-4                              2,048
+├─Linear: 1-2                                      52,480,000
+===========================================================================
+Total params: 356,712,448
+Trainable params: 356,712,448
+Non-trainable params: 0
+===========================================================================
+</code></pre>
+<p>You can see a repeated block of the LLM in the highlighted text above. It's slightly different from the original transformer architecture but follows the same principles. Next, we demonstrate the tokenizer encoding an input sentence into tokens based on the vocabulary and decoding the tokens back to vocables.</p>
+<p>The second part contains the tokenizer summary in the same output, as shown below.</p>
+<p>Tokenizer summarization output:</p>
+<pre><code class="language-text">Tokenizer summary:
+Tokenizer vocabulary size is 50257
+Dummy prompt: def hello_world(): print('Hello, world!')
+Encoded:     [4299, 23748, 62, 6894, 33529, 3601, 10786, 15496, 11, 995, 0, 11537]
+Round trip:  |def| hello|_|world|():| print|('|Hello|,| world|!|')|
+</code></pre>
+<p>In this model, we have 50,257 tokens in the vocabulary precisely. Also, you can see the indexes for each token in the sentence "def hello_world(): print('Hello, world!')" and the result of detokenizing the indexes vector back to vocables - |def| hello|_|world|():| print|('|Hello|,| world|!|')|. Notice that vocables can be words with spaces, punctuation, or symbols.</p>
+<p>Finally, we see a user prompt in the console and the result code.</p>
+<p>After the summarizations, the program will prompt for a sentence, either a function header or a description of the code's functionality.</p>
+<p>User prompt and generated code:</p>
+<pre><code class="language-text">Enter a function signature or description: Write a function that capitalizes all letters from a string
+Write a function that capitalizes all letters from a string. For example, if the input string is &quot;the sky is blue&quot;, the output should be &quot;blue is sky the&quot;.
+&quot;&quot;&quot;
+def capitalize_string(string):
+    return string.capitalize()
+print(capitalize_string(&quot;the sky is blue&quot;))
+</code></pre>
+<p>You can play around with your first LLM. As possible suggestions, you can use the following items:</p>
+<ul>
+<li>Write a function that capitalizes all letters from a string</li>
+<li>Code a function that reads a file and capitalizes all initial letters of each word</li>
+</ul>
+<p>Now that we have seen an LLM in action, how do we go from simply coding to complete development? We explore that next.</p>
+<h3 id="from-coding-to-development">From coding to development</h3>
+<p>Coding is the pillar of software development, but it's not all. In this section, we discuss other aspects of development that we must consider when adopting a coding LLM.</p>
+<h4 id="methodology-aspects">Methodology aspects</h4>
+<p>Either working in a DevOps or pure Agile shop, any LLM must adhere to their development practices. It's common to use LLMs to generate software tests or documentation as the first experimentation with AI-assisted development. If Test-Driven Development (TDD) is the norm, the LLM should render the test case before its related code.</p>
+<h4 id="governance-aspects">Governance aspects</h4>
+<p>As of the time of writing this book, no AI-generated art is copyrightable. This ordinance means you cannot claim ownership over something an LLM generated, for example. That imposes a formal governance in the development process to handle generated assets. We recommend marking all files that have generated code accordingly to ease legal disputes. We used GitHub Copilot to render code for this book in the practice labs. We added the following comment:</p>
+<pre><code class="language-python"># This file contains code generated by GitHub Copilot and edited by a human.
+</code></pre>
+<blockquote>
+<p>Important note: The generated code usually doesn't perfectly match the development process standards or may contain errors or security risks. It's up to the developer to fix those items, so we say a human has edited it.</p>
+</blockquote>
+<h4 id="security-aspects">Security aspects</h4>
+<p>Can an LLM generate code with vulnerabilities or malicious intentions? Absolutely yes. Again, the model may render code with faults if the training datasets have vulnerable code exemplars. Whether a human or LLM is coding, Source Code Analytics is necessary to scan source code for vulnerabilities and security threats.</p>
+<p>Another type of attack inherent to LLMs is prompt injections. According to the OWASP Foundation: "Prompt Injection Vulnerability occurs when an attacker manipulates a large language model (LLM) through crafted inputs, causing the LLM to unknowingly execute the attacker's intentions. This can be done directly by "jailbreaking" the system prompt or indirectly through manipulated external inputs, potentially leading to data exfiltration, social engineering, and other issue." In the Further reading section, we point the readers to the OWASP top-10 security risks.</p>
+<h3 id="llm-limitations-and-problems">LLM limitations and problems</h3>
+<p>Although LLMs are technological breakthroughs and the newest disruptive change in the technical professions, they are far from perfect. The first limitation is the required amount of computing resources to run LLMs. It's only possible today to use LLMs at scale by employing high-performance computers with hundreds of gigabytes of RAM and dozens of Graphical Processing Units (GPUs are CPUs specialized in vectorial calculations that happen all the time inside neural networks). This configuration alone increases the costs of any LLM runtime, even when we deploy them into cloud platforms.</p>
+<p>A second limitation is the market's need for AI skills. With training DevOps engineers, SREs, software engineers, and cloud engineers on AI/ML technologies, it will scale enough to be adopted by companies. Hopefully, this book will help in this matter.</p>
+<p>In terms of problems, LLMs suffer from hallucinations. A hallucination in this context is when an LLM throws a completely erroneous, nonsensical, or unrealistic text as an answer. Many studies correlate the causes and contributor factors for this LLM behavior, which is also significant for commercial models. A prompt injection can cause an LLM hallucination, but it can occur naturally due to problems in the training phase.</p>
+<p>Another problem is LLM hypnosis, a prompt injection type that tricks LLMs into exposing confidential information or creating malicious/vulnerable code by playing nested games with a chat-based LLM.</p>
+<p>With those limitations and problems, it's clear that human supervision to train the models and sample predictions is still required. Let's discuss how to use AI as a co-programmer next.</p>
+<h2 id="ai-as-co-programmer">AI as co-programmer</h2>
+<p>A single code-generator LLM may not be enough for an enterprise-class software development process. Many commercial programs rely on multiple LLMs and other ML models to provide a broad spectrum of services for development. Also, humans must check and supervise the AI work because of its limitations and responsible AI directives. Fully automated prediction checks and AI supervising AI are being discussed. Companies can use a GenAI system with various LLM and ML models as a co-programmer, which is a possible solution to overcome those restrictions.</p>
+<p>We divide this theme into two sections:</p>
+<ul>
+<li>Multiple models approach</li>
+<li>Limited memory AI approach</li>
+</ul>
+<p>Let's check which functionalities a co-programmer AI needs next.</p>
+<h3 id="multiple-models-approach">Multiple models approach</h3>
+<p>We usually have four main functionalities on a GenAI through various LLMs:</p>
+<ul>
+<li>Generation: GenAI generates lines of code based on a description in natural language.</li>
+<li>Transpilation: GenAI transforms code written in one language to another with a similar level of abstraction.</li>
+<li>Explanation: GenAI explains in detail what a block of code does.</li>
+<li>Refactoring: GenAI suggests improvements in the efficiency of a code block without modifying its original intent.</li>
+</ul>
+<p>With those basic operations, a co-programming GenAI system goes beyond the code auto-completion in some IDEs. The latter uses a simple ML model to infer the following word in the line of code, while LLMs can generate entire blocks and sentences.</p>
+<p>Another aspect is the programming languages the GenAI system can work with. It may need to read natural language and forge lines of code in many languages, including JavaScript, Go, Perl, PHP, Ruby, Swift TypeScript, and even Shell, besides Python.</p>
+<p>It's possible to have a foundation model for generating code in multiple languages and fine-tune LLMs out of it for specific programming languages.</p>
+<p>Below is an example of a GenAI system generating a complete development asset, including code, comments, and explanation. The first screenshot contains the resulting code and comments for each statement.</p>
+<p><img alt="3.3" src="../assets/chapter3-3a.png" />
+Figure 3.3 - Google Gemini's generated code and comments for the request</p>
+<p>The second screenshot explains the generated code, including what it does and examples of how to use it.</p>
+<p><img alt="3.4" src="../assets/chapter3-4a.png" />
+Figure 3.4 - Google Gemini's generated explanation about the previous function</p>
+<p>Google Gemini is a GenAI service available online at this link: https://gemini.google.com.</p>
+<p>Next, let's check how the continuous development works.</p>
+<h3 id="limited-memory-ai-approach">Limited memory AI approach</h3>
+<p>You can continue improving an LLM by conducting reinforcement training in the foundation model or fine-tuning a new LLM with historical data from the last interactions. In other words, we can utilize the code produced with AI help and refined by humans in such efforts. Having data pipelines under the DataOps disciplines is essential to move code back to the training dataset. We cannot use all code blocks for re-training or reinforcement training, but only the samples leading to high quality and security.</p>
+<p>We may have a data privacy constraint if the AI system or LLM is hosted in the cloud. We want to keep your code samples private from everybody else. For that, we need to use a reactive machine approach. We rely on the current AI system performance and don't expect to improve it.</p>
+<p>For example, according to GitHub's privacy statement, "neither your Prompts nor Suggestions will be shared or used as suggested code for other users of GitHub Copilot." Of course, publishing your code and the comments used to generate code through Copilot on a public repository may defeat this data privacy if not done consciously.</p>
+<p>Now that you understand a co-programmer GenAI system let's get into practice.</p>
+<h2 id="practice-implementing-github-copilot">Practice - Implementing GitHub Copilot</h2>
+<p>We go into practice by exploring the AI system from GitHub called Copilot. You will need the following pre-requisite knowledge to appreciate this lab:</p>
+<ul>
+<li>Familiarity with JavaScript programming and GitHub</li>
+<li>Basic understanding of Microsoft VS Code IDE</li>
+</ul>
+<p>We divide this practical lab into three sections:</p>
+<ul>
+<li>Lab architecture</li>
+<li>Lab contents</li>
+<li>Lab instructions</li>
+</ul>
+<p>Let's begin with understanding the architecture of this lab first.</p>
+<h3 id="lab-architecture">Lab architecture</h3>
+<p>This lab uses Microsoft Visual Studio Code (simply VS Code) as an IDE. You will need to have it installed on a laptop. Furthermore, it uses Node.js and NPM for application development examples, but you can also use other programming languages.</p>
+<p><img alt="3.5" src="../assets/chapter3-5.png" />
+Figure 3.5 - GitHub Copilot lab architecture</p>
+<p>The VS Code IDE has the GitHub Copilot plugin installed that communicates with the GenAI system through the GitHub platform. To do so, you will need a GitHub account and a subscription to Copilot.</p>
+<h3 id="lab-contents">Lab contents</h3>
+<p>Enable Copilot for your GitHub personal account. You can sign up for free at the link below if you need a GitHub personal account.</p>
+<p>https://github.com/</p>
+<p>We assume you have one ready for the rest of the below instructions.</p>
+<p>The first task is enabling the Copilot feature for your GitHub account; you can do that by selecting one of the pricing plans at this link: https://github.com/features/copilot#pricing. It's only free for verified students, teachers, and maintainers of popular open-source projects.</p>
+<p><img alt="3.6" src="../assets/chapter3-6.png" />
+Figure 3.6 - GitHub Copilot configuration</p>
+<p>Next, you need to indicate whether or not you want the code suggestions coming from public code and if Copilot can use your snippets to improve the model (re-train it).</p>
+<p>After you enable it for your GitHub account, the second task is to install Copilot into your preferred IDE. We use VS Code, but GitHub provides a package for other IDEs. The installation process with the VS Code tool is straightforward.</p>
+<ol>
+<li>Open VS Code and click on Extensions in the left navigation panel.</li>
+<li>Look for the copilot term and select the GitHub Copilot extension.</li>
+<li>Use your GitHub credentials if you don't have any VS Code extension for GitHub yet.</li>
+<li>Install it and make sure it's enabled globally.</li>
+</ol>
+<p><img alt="3.7" src="../assets/chapter3-7.png" />
+Figure 3.7 - Copilot plugin installed in the VS Code</p>
+<p>You can see the list and specific installation procedure here - https://docs.github.com/en/copilot/using-github-copilot/getting-started-with-github-copilot. Also, you can download and install VS Code from this official website: https://code.visualstudio.com.</p>
+<h3 id="lab-instructions">Lab instructions</h3>
+<p>After you have the Copilot extension, it's time to test it. Just open a project folder or create a new one.</p>
+<p>Then, create a new file; you can name it after copilot-test.js. If you don't have the JavaScript extension, you will be prompted to install it. Let's craft a comment that will trigger Copilot to generate code. Enter the following statement:</p>
+<pre><code class="language-javascript">// A function that reads a JSON file and returns the number of fields in the JSON object
+</code></pre>
+<p>Then, hit the Ctrl + Enter to see possible solutions in a separate window. By the way, you can see all the keyboard shortcuts for VS Code in this document. It can bring up to 10 possible recommendations. Check the one that matches your style and click on the Accept Solution link at the end of the section.</p>
+<p>We will deploy a second LLM based on Code LLaMA in the next lab.</p>
+<h2 id="practice-implementing-code-llama">Practice - Implementing Code LLaMA</h2>
+<p>We close this chapter by deploying our second LLM, Code LLaMA, from Meta. You will need the following pre-requisite knowledge to appreciate this lab:</p>
+<ul>
+<li>Familiarity with Python programming and GitHub</li>
+<li>Basic understanding of Microsoft VS Code IDE</li>
+<li>At least 32 GB of RAM (LLMs consume a lot of memory) in your laptop</li>
+</ul>
+<p>We divide this first practical lab into three sections:</p>
+<ul>
+<li>Lab architecture</li>
+<li>Lab contents</li>
+<li>Lab instructions</li>
+</ul>
+<p>Let's begin with understanding the architecture of this lab first.</p>
+<h3 id="lab-architecture_1">Lab architecture</h3>
+<p>This lab uses Python (versions 3.8-3.10) with libraries from the Python Package Index (PyPi): PyTorch (torch), transformers, and torchinfo. You will need to have the Python and PIP commands installed on a laptop with access to the Internet.</p>
+<p><img alt="3.8" src="../assets/chapter3-8.png" />
+Figure 3.8 - Code LLaMA LLM lab architecture</p>
+<p>The PIP command pulls the packages from PyPi and installs them on the laptop. After PIP configures the libraries, we use the git command to clone the repository in GitHub, which contains the Python code used in this lab.</p>
+<h3 id="lab-contents_1">Lab contents</h3>
+<p>You can clone the GitHub repository by entering the following command in your terminal:</p>
+<pre><code class="language-console">$ git clone git@github.com:PacktPublishing/AI-for-DevOps-and-Site-Reliability-Engineering.git
+</code></pre>
+<p>If you're using the GitHub Desktop, you can clone this URL: https://github.com/PacktPublishing/AI-for-DevOps-and-Site-Reliability-Engineering.</p>
+<p>To access the Python content, go to this directory:</p>
+<pre><code class="language-console">$ cd AI-for-DevOps-and-Site-Reliability-Engineering/Chapter03/code-llama
+</code></pre>
+<p>Within this repository, there is a folder called Chapter03. All the content for this chapter resides there. This lab utilizes the code-llama-llm.py and requirements.txt files in the code-llama sub-directory:</p>
+<pre><code class="language-console">$ ls
+code-llama-llm.py
+requirements.txt
+convert_llama_weights_to_hf.py
+model-converter.sh
+</code></pre>
+<p>We are importing the above libraries mentioned. If you haven't installed them yet, you must execute the following command before you can use them:</p>
+<pre><code class="language-console">$ pip install -r requirerments.txt
+</code></pre>
+<p>Inside this directory, you're going to find the code-llama-llm.py file. It contains the following blocks: generator function, tokenizer and model loading, model summarization, tokenizer summarization, and prompt loop.</p>
+<p>The following line of code defines which model to download:</p>
+<pre><code class="language-python">llm_name = &quot;codellama/CodeLlama-7b-Python-hf&quot;
+</code></pre>
+<p>Hugging Face maintains this model, but alternatively, you can download the model directly from Meta. However, you must use the model-converter.sh script to convert Meta's model to Hugging Face format. An example of usage would be:</p>
+<pre><code class="language-console">$ ./model-converter.sh CodeLlama-7b-Python/ CodeLlama-7b-Python-hf/ 7b
+</code></pre>
+<p>You can download it from this site after you fill out its form:</p>
+<p>https://ai.meta.com/resources/models-and-libraries/llama-downloads/.</p>
+<h3 id="lab-instructions_1">Lab instructions</h3>
+<p>After the lab requirements are in place, it's time to run it. All you need to do is issue the following commands:</p>
+<pre><code class="language-console">$ cd code-llama
+$ python code-llama-llm.py
+</code></pre>
+<p>The preceding command will render a model and tokenizer summarization and prompt for an input.</p>
+<p>For instance, you can try the following combinations:</p>
+<ul>
+<li>Write a function that adds two matrices.</li>
+<li>Code a function that capitalizes only the initial letters of a given phrase.</li>
+<li>Code a function that reads a CSV file and presents it as a table on the screen.</li>
+</ul>
+<p>Try to modify the sentences and check if you can improve the performance of this model. We hope you enjoyed this first lab!</p>
+<h2 id="summary">Summary</h2>
+<p>GenAI has been the flagship of AI since the advent of ChatGPT. LLMs are the engines of GenAI and the most critical piece in modern software development. DevOps engineers (and SREs) must harness this fantastic force of current technology.</p>
+<p>We visited an x-ray of an LLM to understand better how GenAI generates code. We checked CodeGen in detail and how this actual LLM implementation renders Python code. Understand how to go from simple coding to continuous development using AI as a co-programmer to circumvent some LLM problems. We got practical knowledge on implementing GitHub Copilot and deploying the Code LLaMA.</p>
+<p>You should be able to explain what an LLM is and how it's part of a GenAI system. You can employ LLMs to generate not just code but comments and explanations. Know how to move from coding to complete development to continuous development. You should be familiar with GitHub Copilot, CodeGen, and Code LLaMA in a practical manner.</p>
+<p>The next chapter discusses AI applications to DevOps processes with continuous integration and build.</p>
+<h2 id="further-reading">Further reading</h2>
+<p>You can expand and deepen your knowledge of GenAI and LLMs. Find below some excellent sources of additional reading.</p>
+<ul>
+<li>Learn more about the CodeGen implementation in Python with the blog post below: https://nccgroup.github.io/ataraxy/ml103/NCCGroup_ML103_blog.html</li>
+<li>Check this good article on the transformer architecture for LLMs: https://deeprevision.github.io/posts/001-transformer/</li>
+<li>You can read the original article on the transformer architecture design for LLMs in the link below: https://arxiv.org/abs/1706.03762</li>
+<li>Read the most meaningful vulnerabilities and attack surfaces for LLMs from the OWASP foundation at this link: https://owasp.org/www-project-top-10-for-large-language-model-applications/</li>
+<li>Learn how Hugging Face maintains the Code LLaMA model at this link: https://huggingface.co/blog/codellama</li>
+</ul>
+<h2 id="end">End</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      The SRE Manifesto © 2022-2026 by its authors and collaborators is licensed under CC BY 4.0.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["content.code.annotate", "content.tabs.link", "navigation.sections", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.integrate"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
